@@ -1,0 +1,28 @@
+{
+  "name": "Moyoyasan VPM",
+  "id": "com.moyoyasan.vpm",
+  "author": "Moyoyasan",
+  "url": "https://moyokurumi.github.io/moyoyasan-vpm/index.json",
+  "packages": {
+    "com.moyoyasan.scene-thumbnailer": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.moyoyasan.scene-thumbnailer",
+          "displayName": "Moyo Scene Thumbnailer",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "unityRelease": "22f1",
+          "description": "Generate and display portrait thumbnails for saved Unity scenes in the Project window.",
+          "author": {
+            "name": "Moyoyasan",
+            "email": "moyokurumi@users.noreply.github.com",
+            "url": "https://github.com/moyokurumi"
+          },
+          "url": "https://github.com/moyokurumi/moyoyasan-vpm/releases/download/com.moyoyasan.scene-thumbnailer-v0.1.0/com.moyoyasan.scene-thumbnailer-0.1.0.zip",
+          "changelogUrl": "https://github.com/moyokurumi/moyoyasan-vpm/releases",
+          "zipSHA256": "f49e2b4540c0c0269568bda53e1a258f6740652f02d67c33523231582f765d85"
+        }
+      }
+    }
+  }
+}

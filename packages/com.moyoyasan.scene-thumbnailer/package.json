@@ -1,0 +1,15 @@
+{
+  "name": "com.moyoyasan.scene-thumbnailer",
+  "displayName": "Moyo Scene Thumbnailer",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "unityRelease": "22f1",
+  "description": "Generate and display portrait thumbnails for saved Unity scenes in the Project window.",
+  "author": {
+    "name": "Moyoyasan",
+    "email": "moyokurumi@users.noreply.github.com",
+    "url": "https://github.com/moyokurumi"
+  },
+  "url": "https://github.com/moyokurumi/moyoyasan-vpm/releases/download/com.moyoyasan.scene-thumbnailer-v0.1.0/com.moyoyasan.scene-thumbnailer-0.1.0.zip",
+  "changelogUrl": "https://github.com/moyokurumi/moyoyasan-vpm/releases"
+}
